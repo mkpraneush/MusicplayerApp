@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3E5F5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="🎵 My Music Library"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#6A1B9A"
+            android:layout_marginBottom="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/song1"
+            android:text="🎼 Classical 1"
+            android:textColor="#4A148C"
+            android:backgroundTint="#E1BEE7"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:id="@+id/song2"
+            android:text="🎼 Classical 2"
+            android:textColor="#4A148C"
+            android:backgroundTint="#D1C4E9"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:id="@+id/song3"
+            android:text="🎶 Melody 1"
+            android:textColor="#1A237E"
+            android:backgroundTint="#BBDEFB"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:id="@+id/song4"
+            android:text="🎶 Melody 2"
+            android:textColor="#004D40"
+            android:backgroundTint="#B2DFDB"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+    </LinearLayout>
+</ScrollView>
